@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=MedievalSharp&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1614;
+  background-image: radial-gradient(#2d241e 1px, transparent 0);
+  background-size: 24px 24px;
+  color: #2b1e16;
+  font-family: 'MedievalSharp', Georgia, serif;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Medieval Scroll Card */
+.card {
+  background: #f2e3c6;
+  background-image: linear-gradient(to bottom, #f7ebd3, #e6d3af);
+  width: 100%;
+  max-width: 540px;
+  padding: 28px;
+  border-radius: 4px;
+  border: 3px solid #5c3a21;
+  box-shadow: 0 0 0 4px #2b1a0e, 0 10px 25px rgba(0,0,0,0.8);
+  margin-bottom: 32px;
+  position: relative;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #4a0e0e;
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  letter-spacing: 1px;
+  text-align: center;
+  border-bottom: 2px dashed #8c6d53;
+  padding-bottom: 10px;
+  text-transform: uppercase;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Parchment Form Inputs */
+input[type="text"], textarea, select {
+  width: 100%;
+  padding: 12px;
+  background: #fcf6e8;
+  border: 2px solid #8c6d53;
+  border-radius: 3px;
+  font-family: 'MedievalSharp', serif;
+  font-size: 16px;
+  color: #2b1e16;
+  outline: none;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.15);
+}
+
+input[type="text"]:focus, textarea:focus, select:focus {
+  border-color: #8c1c1c;
+  background: #ffffff;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+/* Wax Seal Style Submit Button */
+button.btn-submit {
+  align-self: center;
+  background-color: #8c1c1c;
+  background-image: linear-gradient(to bottom, #a32222, #731616);
+  color: #f7ebd3;
+  border: 2px solid #4a0e0e;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+}
+
+button.btn-submit:hover {
+  background-color: #a32222;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.6);
+}
+
+/* Quests / Tasks Section */
+.tasks-container {
+  width: 100%;
+  max-width: 540px;
+}
+
+.tasks-title {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #f7ebd3;
+  margin-bottom: 16px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.task-item {
+  background: #e6d3af;
+  border: 2px solid #5c3a21;
+  padding: 16px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+.task-info h4 {
+  margin: 0 0 6px 0;
+  color: #4a0e0e;
+  font-family: 'Cinzel', serif;
+  font-size: 18px;
+}
+
+.task-info p {
+  margin: 0 0 10px 0;
+  color: #3d2b1f;
+  font-size: 15px;
+}
+
+/* Status Badges */
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 12px;
+  border-radius: 3px;
+  font-family: 'Cinzel', serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid rgba(0,0,0,0.2);
+}
+
+.status-Pending {
+  background: #d97706;
+  color: #fff8eb;
+}
+
+.status-Completed {
+  background: #15803d;
+  color: #f0fdf4;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1px solid #1e40af;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn {
+  background: #8c1c1c;
+  color: #ffffff;
+  border: 1px solid #4a0e0e;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}

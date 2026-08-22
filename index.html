@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quest Log</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Inscribe New Quest</h2>
+    <form id="todo-form">
+      <input type="text" id="task-title" placeholder="Quest Title..." required />
+      <textarea id="task-desc" placeholder="Quest Details (optional)..."></textarea>
+      <select id="task-status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <button type="submit" class="btn-submit">Seal & Register</button>
+    </form>
+  </div>
+
+  <div class="tasks-container">
+    <div class="tasks-title">Active Quests</div>
+    <div id="todo-list"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
